@@ -1,0 +1,402 @@
+┌──(mihika㉿mikiha)-[~]
+└─$ gcc --version
+g++ --version
+
+gcc (Debian 13.2.0-23) 13.2.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+g++ (Debian 13.2.0-23) 13.2.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+                                                                                            
+┌──(mihika㉿mikiha)-[~]
+└─$ pacman -Syu      # First full system update
+pacman -S mingw-w64-ucrt-x86_64-gcc   # Install latest GCC
+
+Command 'pacman' not found, but can be installed with:
+sudo apt install pacman-package-manager
+Do you want to install it? (N/y)y
+sudo apt install pacman-package-manager
+[sudo] password for mihika: 
+The following packages were automatically installed and are no longer required:
+  icu-devtools  libfcgi-bin  libicu-dev
+Use 'sudo apt autoremove' to remove them.
+
+Upgrading:
+  install-info               libhtml-parser-perl           libtext-csv-xs-perl
+  libalgorithm-diff-xs-perl  libio-compress-brotli-perl    libtext-iconv-perl
+  libapt-pkg-perl            libjson-xs-perl               libunicode-linebreak-perl
+  libbit-vector-perl         liblocale-gettext-perl        libunicode-map-perl
+  libclone-perl              libmath-random-isaac-xs-perl  libuuid-perl
+  libcommon-sense-perl       libnet-dbus-perl              libxml-parser-perl
+  libcompress-raw-lzma-perl  libnet-dns-sec-perl           libxml2
+  libcrypt-ssleay-perl       libnet-libidn2-perl           libxml2-dev
+  libdate-calc-xs-perl       libnet-ssh2-perl              libxml2-utils
+  libdbd-mariadb-perl        libnet-ssleay-perl            perl
+  libdbi-perl                libsocket6-perl               perl-base
+  libencode-perl             libstring-crc32-perl          perl-tk
+  libfcgi-perl               libterm-readkey-perl
+  libfile-fcntllock-perl     libtext-charwidth-perl
+
+Installing:
+  pacman-package-manager
+
+Installing dependencies:
+  libalpm15           libpkgconf3                   libxml-sax-expat-perl  pkgconf-bin
+  libfcgi0t64         libtext-unidecode-perl        libxml-sax-perl        texinfo
+  libgdbm-compat4t64  libxml-libxml-perl            makepkg                texinfo-lib
+  libgdbm6t64         libxml-namespacesupport-perl  perl-modules-5.40
+  libperl5.40         libxml-sax-base-perl          pkgconf
+
+Suggested packages:
+  gdbm-l10n  libxml-sax-expatxs-perl  archlinux-keyring
+
+Recommended packages:
+  libfcgi-bin
+
+REMOVING:
+  libfcgi0ldbl  libgdbm-compat4  libgdbm6
+
+Summary:
+  Upgrading: 40, Installing: 19, Removing: 3, Not Upgrading: 2405
+  Download size: 5226 kB / 21.1 MB
+  Space needed: 69.9 MB / 45.2 GB available
+
+Continue? [Y/n] y
+Err:1 http://http.kali.org/kali kali-rolling/main amd64 libmath-random-isaac-xs-perl amd64 1.004-3+b4
+  403  Forbidden [IP: 192.168.1.8 8090]
+Get:2 http://http.kali.org/kali kali-rolling/main amd64 install-info amd64 7.1.1-1+b1 [166 kB]
+Get:4 http://kali.download/kali kali-rolling/main amd64 libpkgconf3 amd64 1.8.1-4 [36.4 kB]
+Get:3 http://http.kali.org/kali kali-rolling/main amd64 libalpm15 amd64 15.0.0-1+b1 [228 kB]
+Err:6 http://http.kali.org/kali kali-rolling/main amd64 libxml2-dev amd64 2.12.7+dfsg+really2.9.14-0.4
+  404  Not Found [IP: 54.39.128.230 80]
+Get:5 http://mirror.aktkn.sg/kali kali-rolling/main amd64 libtext-unidecode-perl all 1.30-3 [101 kB]
+Err:7 http://http.kali.org/kali kali-rolling/main amd64 libxml2 amd64 2.12.7+dfsg+really2.9.14-0.4
+  404  Not Found [IP: 54.39.128.230 80]
+Get:8 http://kali.download/kali kali-rolling/main amd64 libxml-namespacesupport-perl all 1.12-2 [15.1 kB]
+Get:9 http://mirror.kku.ac.th/kali kali-rolling/main amd64 libxml-sax-base-perl all 1.09-3 [20.6 kB]
+Get:10 http://http.kali.org/kali kali-rolling/main amd64 libxml-sax-perl all 1.02+dfsg-4 [53.4 kB]
+Get:11 http://http.kali.org/kali kali-rolling/main amd64 libxml-libxml-perl amd64 2.0207+dfsg+really+2.0134-5+b2 [314 kB]
+Get:12 http://kali.download/kali kali-rolling/main amd64 libxml-sax-expat-perl all 0.51-2 [11.1 kB]
+Err:13 http://http.kali.org/kali kali-rolling/main amd64 libxml2-utils amd64 2.12.7+dfsg+really2.9.14-0.4
+  404  Not Found [IP: 54.39.128.230 80]
+Get:14 http://kali.download/kali kali-rolling/main amd64 pkgconf-bin amd64 1.8.1-4 [30.2 kB]
+Get:15 http://kali.download/kali kali-rolling/main amd64 pkgconf amd64 1.8.1-4 [26.2 kB]
+Get:16 http://http.kali.org/kali kali-rolling/main amd64 texinfo-lib amd64 7.1.1-1+b1 [232 kB]
+Get:17 http://mirror.sg.gs/kali kali-rolling/main amd64 texinfo all 7.1.1-1 [1753 kB]
+Get:18 http://http.kali.org/kali kali-rolling/main amd64 makepkg amd64 7.0.0-1+b1 [81.5 kB]
+Get:19 http://http.kali.org/kali kali-rolling/main amd64 pacman-package-manager amd64 7.0.0-1+b1 [550 kB]
+Fetched 3619 kB in 5s (697 kB/s)             
+Error: Failed to fetch http://192.168.1.8:8090/ips/block/webcat?cat=1027&pl=0&lu=0&url=aHR0cDovL2h0dHAua2FsaS5vcmcva2FsaS9wb29sL21haW4vbGlibS9saWJtYXRoLXJhbmRvbS1pc2FhYy14cy1wZXJsL2xpYm1hdGgtcmFuZG9tLWlzYWFjLXhzLXBlcmxfMS4wMDQtMyUyYmI0X2FtZDY0LmRlYg~~  403  Forbidden [IP: 192.168.1.8 8090]
+Error: Failed to fetch http://http.kali.org/kali/pool/main/libx/libxml2/libxml2-dev_2.12.7%2bdfsg%2breally2.9.14-0.4_amd64.deb  404  Not Found [IP: 54.39.128.230 80]
+Error: Failed to fetch http://http.kali.org/kali/pool/main/libx/libxml2/libxml2_2.12.7%2bdfsg%2breally2.9.14-0.4_amd64.deb  404  Not Found [IP: 54.39.128.230 80]
+Error: Failed to fetch http://http.kali.org/kali/pool/main/libx/libxml2/libxml2-utils_2.12.7%2bdfsg%2breally2.9.14-0.4_amd64.deb  404  Not Found [IP: 54.39.128.230 80]
+Error: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+Command 'pacman' not found, but can be installed with:
+sudo apt install pacman-package-manager
+Do you want to install it? (N/y)y
+sudo apt install pacman-package-manager
+The following packages were automatically installed and are no longer required:
+  icu-devtools  libfcgi-bin  libicu-dev
+Use 'sudo apt autoremove' to remove them.
+
+Upgrading:
+  install-info               libhtml-parser-perl           libtext-csv-xs-perl
+  libalgorithm-diff-xs-perl  libio-compress-brotli-perl    libtext-iconv-perl
+  libapt-pkg-perl            libjson-xs-perl               libunicode-linebreak-perl
+  libbit-vector-perl         liblocale-gettext-perl        libunicode-map-perl
+  libclone-perl              libmath-random-isaac-xs-perl  libuuid-perl
+  libcommon-sense-perl       libnet-dbus-perl              libxml-parser-perl
+  libcompress-raw-lzma-perl  libnet-dns-sec-perl           libxml2
+  libcrypt-ssleay-perl       libnet-libidn2-perl           libxml2-dev
+  libdate-calc-xs-perl       libnet-ssh2-perl              libxml2-utils
+  libdbd-mariadb-perl        libnet-ssleay-perl            perl
+  libdbi-perl                libsocket6-perl               perl-base
+  libencode-perl             libstring-crc32-perl          perl-tk
+  libfcgi-perl               libterm-readkey-perl
+  libfile-fcntllock-perl     libtext-charwidth-perl
+
+Installing:
+  pacman-package-manager
+
+Installing dependencies:
+  libalpm15           libpkgconf3                   libxml-sax-expat-perl  pkgconf-bin
+  libfcgi0t64         libtext-unidecode-perl        libxml-sax-perl        texinfo
+  libgdbm-compat4t64  libxml-libxml-perl            makepkg                texinfo-lib
+  libgdbm6t64         libxml-namespacesupport-perl  perl-modules-5.40
+  libperl5.40         libxml-sax-base-perl          pkgconf
+
+Suggested packages:
+  gdbm-l10n  libxml-sax-expatxs-perl  archlinux-keyring
+
+Recommended packages:
+  libfcgi-bin
+
+REMOVING:
+  libfcgi0ldbl  libgdbm-compat4  libgdbm6
+
+Summary:
+  Upgrading: 40, Installing: 19, Removing: 3, Not Upgrading: 2405
+  Download size: 1607 kB / 21.1 MB
+  Space needed: 69.9 MB / 45.2 GB available
+
+Continue? [Y/n] y
+Err:1 http://http.kali.org/kali kali-rolling/main amd64 libmath-random-isaac-xs-perl amd64 1.004-3+b4
+  403  Forbidden [IP: 192.168.1.8 8090]
+Err:2 http://http.kali.org/kali kali-rolling/main amd64 libxml2-dev amd64 2.12.7+dfsg+really2.9.14-0.4
+  404  Not Found [IP: 54.39.128.230 80]
+Err:3 http://http.kali.org/kali kali-rolling/main amd64 libxml2 amd64 2.12.7+dfsg+really2.9.14-0.4
+  404  Not Found [IP: 54.39.128.230 80]
+Err:4 http://http.kali.org/kali kali-rolling/main amd64 libxml2-utils amd64 2.12.7+dfsg+really2.9.14-0.4
+  404  Not Found [IP: 54.39.128.230 80]
+Error: Failed to fetch http://192.168.1.8:8090/ips/block/webcat?cat=1027&pl=0&lu=0&url=aHR0cDovL2h0dHAua2FsaS5vcmcva2FsaS9wb29sL21haW4vbGlibS9saWJtYXRoLXJhbmRvbS1pc2FhYy14cy1wZXJsL2xpYm1hdGgtcmFuZG9tLWlzYWFjLXhzLXBlcmxfMS4wMDQtMyUyYmI0X2FtZDY0LmRlYg~~  403  Forbidden [IP: 192.168.1.8 8090]
+Error: Failed to fetch http://http.kali.org/kali/pool/main/libx/libxml2/libxml2-dev_2.12.7%2bdfsg%2breally2.9.14-0.4_amd64.deb  404  Not Found [IP: 54.39.128.230 80]
+Error: Failed to fetch http://http.kali.org/kali/pool/main/libx/libxml2/libxml2_2.12.7%2bdfsg%2breally2.9.14-0.4_amd64.deb  404  Not Found [IP: 54.39.128.230 80]
+Error: Failed to fetch http://http.kali.org/kali/pool/main/libx/libxml2/libxml2-utils_2.12.7%2bdfsg%2breally2.9.14-0.4_amd64.deb  404  Not Found [IP: 54.39.128.230 80]
+Error: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+                                                                                            
+┌──(mihika㉿mikiha)-[~]
+└─$ gcc --version                              
+g++ --version                                             
+
+gcc (Debian 13.2.0-23) 13.2.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+g++ (Debian 13.2.0-23) 13.2.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+                                                                                            
+┌──(mihika㉿mikiha)-[~]
+└─$ -fopenmp
+-fopenmp: command not found
+                                                                                            
+┌──(mihika㉿mikiha)-[~]
+└─$ sudo apt install build-essential
+
+The following package was automatically installed and is no longer required:
+  cpp-13
+Use 'sudo apt autoremove' to remove it.
+
+Upgrading:
+  build-essential       g++-x86-64-linux-gnu  libasan8      libgomp1      libstdc++6
+  cpp                   gcc                   libatomic1    libhwasan0    libtsan2
+  cpp-x86-64-linux-gnu  gcc-14-base           libcc1-0      libitm1       libubsan1
+  dpkg                  gcc-x86-64-linux-gnu  libdpkg-perl  liblsan0
+  dpkg-dev              lib32gcc-s1           libgcc-s1     libobjc4
+  g++                   lib32stdc++6          libgfortran5  libquadmath0
+
+Installing dependencies:
+  cpp-14                   g++-14-x86-64-linux-gnu  libgcc-14-dev
+  cpp-14-x86-64-linux-gnu  gcc-14                   libstdc++-14-dev
+  g++-14                   gcc-14-x86-64-linux-gnu
+
+Suggested packages:
+  gcc-14-locales  g++-14-multilib  gcc-14-multilib
+  cpp-14-doc      gcc-14-doc       libstdc++-14-doc
+
+Summary:
+  Upgrading: 27, Installing: 8, Removing: 0, Not Upgrading: 2418
+  Download size: 65.6 MB
+  Space needed: 185 MB / 45.8 GB available
+
+Continue? [Y/n] y
+Get:1 http://http.kali.org/kali kali-rolling/main amd64 dpkg amd64 1.22.18+kali1 [1547 kB]
+Get:2 http://kali.download/kali kali-rolling/main amd64 lib32gcc-s1 amd64 14.2.0-19 [88.4 kB]
+Get:4 http://kali.download/kali kali-rolling/main amd64 libtsan2 amd64 14.2.0-19 [2460 kB]
+Get:5 http://kali.download/kali kali-rolling/main amd64 gcc-14-base amd64 14.2.0-19 [49.4 kB]
+Get:6 http://http.kali.org/kali kali-rolling/main amd64 libstdc++6 amd64 14.2.0-19 [714 kB]
+Get:3 http://mirror.freedif.org/kali kali-rolling/main amd64 libubsan1 amd64 14.2.0-19 [1074 kB]
+Get:7 http://mirror.aktkn.sg/kali kali-rolling/main amd64 libquadmath0 amd64 14.2.0-19 [145 kB]
+Get:8 http://kali.download/kali kali-rolling/main amd64 libobjc4 amd64 14.2.0-19 [43.3 kB] 
+Get:9 http://kali.download/kali kali-rolling/main amd64 liblsan0 amd64 14.2.0-19 [1204 kB] 
+Get:10 http://kali.download/kali kali-rolling/main amd64 libitm1 amd64 14.2.0-19 [26.0 kB] 
+Get:11 http://mirror.sg.gs/kali kali-rolling/main amd64 libhwasan0 amd64 14.2.0-19 [1488 kB]
+Get:12 http://kali.download/kali kali-rolling/main amd64 libgomp1 amd64 14.2.0-19 [137 kB]
+Get:13 http://kali.download/kali kali-rolling/main amd64 libgfortran5 amd64 14.2.0-19 [836 kB]
+Get:14 http://kali.download/kali kali-rolling/main amd64 libcc1-0 amd64 14.2.0-19 [42.8 kB]
+Get:15 http://kali.download/kali kali-rolling/main amd64 libatomic1 amd64 14.2.0-19 [9308 B]
+Get:16 http://kali.download/kali kali-rolling/main amd64 libasan8 amd64 14.2.0-19 [2725 kB]
+Get:17 http://http.kali.org/kali kali-rolling/main amd64 lib32stdc++6 amd64 14.2.0-19 [745 kB]
+Get:18 http://kali.download/kali kali-rolling/main amd64 libgcc-s1 amd64 14.2.0-19 [72.8 kB]
+Get:20 http://kali.download/kali kali-rolling/main amd64 cpp-14 amd64 14.2.0-19 [1280 B]   
+Get:21 http://http.kali.org/kali kali-rolling/main amd64 g++-x86-64-linux-gnu amd64 4:14.2.0-1 [1200 B]
+Get:19 http://mirror.ourhost.az/kali kali-rolling/main amd64 cpp-14-x86-64-linux-gnu amd64 14.2.0-19 [11.0 MB]
+Get:22 http://http.kali.org/kali kali-rolling/main amd64 g++ amd64 4:14.2.0-1 [1344 B]     
+Get:24 http://kali.download/kali kali-rolling/main amd64 gcc amd64 4:14.2.0-1 [5136 B]     
+Get:23 http://mirror.kku.ac.th/kali kali-rolling/main amd64 gcc-x86-64-linux-gnu amd64 4:14.2.0-1 [1436 B]
+Get:26 http://kali.download/kali kali-rolling/main amd64 cpp amd64 4:14.2.0-1 [1568 B]     
+Get:27 http://mirror.kku.ac.th/kali kali-rolling/main amd64 libgcc-14-dev amd64 14.2.0-19 [2672 kB]
+Get:28 http://kali.download/kali kali-rolling/main amd64 gcc-14-x86-64-linux-gnu amd64 14.2.0-19 [21.4 MB]
+Get:30 http://http.kali.org/kali kali-rolling/main amd64 g++-14-x86-64-linux-gnu amd64 14.2.0-19 [12.1 MB]
+Get:29 http://http.kali.org/kali kali-rolling/main amd64 libstdc++-14-dev amd64 14.2.0-19 [2376 kB]
+Get:34 http://http.kali.org/kali kali-rolling/main amd64 libdpkg-perl all 1.22.18+kali1 [651 kB]
+Get:35 http://kali.download/kali kali-rolling/main amd64 build-essential amd64 12.12 [4624 B]
+Get:31 http://mirror.kku.ac.th/kali kali-rolling/main amd64 gcc-14 amd64 14.2.0-19 [540 kB]
+Get:33 http://http.kali.org/kali kali-rolling/main amd64 dpkg-dev all 1.22.18+kali1 [1340 kB]
+Get:32 http://http.kali.org/kali kali-rolling/main amd64 g++-14 amd64 14.2.0-19 [22.5 kB]  
+Get:25 http://mirror.ourhost.az/kali kali-rolling/main amd64 cpp-x86-64-linux-gnu amd64 4:14.2.0-1 [4840 B]
+Fetched 65.6 MB in 14s (4823 kB/s)                                                         
+Extracting templates from packages: 100%
+(Reading database ... 503401 files and directories currently installed.)
+Preparing to unpack .../dpkg_1.22.18+kali1_amd64.deb ...
+Unpacking dpkg (1.22.18+kali1) over (1.22.4+kali2) ...
+Setting up dpkg (1.22.18+kali1) ...
+(Reading database ... 503398 files and directories currently installed.)
+Preparing to unpack .../lib32gcc-s1_14.2.0-19_amd64.deb ...
+Unpacking lib32gcc-s1 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../libubsan1_14.2.0-19_amd64.deb ...
+Unpacking libubsan1:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../libtsan2_14.2.0-19_amd64.deb ...
+Unpacking libtsan2:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../gcc-14-base_14.2.0-19_amd64.deb ...
+Unpacking gcc-14-base:amd64 (14.2.0-19) over (14-20240201-3) ...
+Setting up gcc-14-base:amd64 (14.2.0-19) ...
+(Reading database ... 503398 files and directories currently installed.)
+Preparing to unpack .../libstdc++6_14.2.0-19_amd64.deb ...
+Unpacking libstdc++6:amd64 (14.2.0-19) over (14-20240201-3) ...
+Setting up libstdc++6:amd64 (14.2.0-19) ...
+(Reading database ... 503398 files and directories currently installed.)
+Preparing to unpack .../00-libquadmath0_14.2.0-19_amd64.deb ...
+Unpacking libquadmath0:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../01-libobjc4_14.2.0-19_amd64.deb ...
+Unpacking libobjc4:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../02-liblsan0_14.2.0-19_amd64.deb ...
+Unpacking liblsan0:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../03-libitm1_14.2.0-19_amd64.deb ...
+Unpacking libitm1:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../04-libhwasan0_14.2.0-19_amd64.deb ...
+Unpacking libhwasan0:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../05-libgomp1_14.2.0-19_amd64.deb ...
+Unpacking libgomp1:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../06-libgfortran5_14.2.0-19_amd64.deb ...
+Unpacking libgfortran5:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../07-libcc1-0_14.2.0-19_amd64.deb ...
+Unpacking libcc1-0:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../08-libatomic1_14.2.0-19_amd64.deb ...
+Unpacking libatomic1:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../09-libasan8_14.2.0-19_amd64.deb ...
+Unpacking libasan8:amd64 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../10-lib32stdc++6_14.2.0-19_amd64.deb ...
+Unpacking lib32stdc++6 (14.2.0-19) over (14-20240201-3) ...
+Preparing to unpack .../11-libgcc-s1_14.2.0-19_amd64.deb ...
+Unpacking libgcc-s1:amd64 (14.2.0-19) over (14-20240201-3) ...
+Setting up libgcc-s1:amd64 (14.2.0-19) ...
+Selecting previously unselected package cpp-14-x86-64-linux-gnu.
+(Reading database ... 503398 files and directories currently installed.)
+Preparing to unpack .../00-cpp-14-x86-64-linux-gnu_14.2.0-19_amd64.deb ...
+Unpacking cpp-14-x86-64-linux-gnu (14.2.0-19) ...
+Selecting previously unselected package cpp-14.
+Preparing to unpack .../01-cpp-14_14.2.0-19_amd64.deb ...
+Unpacking cpp-14 (14.2.0-19) ...
+Preparing to unpack .../02-g++-x86-64-linux-gnu_4%3a14.2.0-1_amd64.deb ...
+Unpacking g++-x86-64-linux-gnu (4:14.2.0-1) over (4:13.2.0-7) ...
+Preparing to unpack .../03-g++_4%3a14.2.0-1_amd64.deb ...
+Unpacking g++ (4:14.2.0-1) over (4:13.2.0-7) ...
+Preparing to unpack .../04-gcc-x86-64-linux-gnu_4%3a14.2.0-1_amd64.deb ...
+Unpacking gcc-x86-64-linux-gnu (4:14.2.0-1) over (4:13.2.0-7) ...
+Preparing to unpack .../05-gcc_4%3a14.2.0-1_amd64.deb ...
+Unpacking gcc (4:14.2.0-1) over (4:13.2.0-7) ...
+Preparing to unpack .../06-cpp-x86-64-linux-gnu_4%3a14.2.0-1_amd64.deb ...
+Unpacking cpp-x86-64-linux-gnu (4:14.2.0-1) over (4:13.2.0-7) ...
+Preparing to unpack .../07-cpp_4%3a14.2.0-1_amd64.deb ...
+Unpacking cpp (4:14.2.0-1) over (4:13.2.0-7) ...
+Selecting previously unselected package libgcc-14-dev:amd64.
+Preparing to unpack .../08-libgcc-14-dev_14.2.0-19_amd64.deb ...
+Unpacking libgcc-14-dev:amd64 (14.2.0-19) ...
+Selecting previously unselected package gcc-14-x86-64-linux-gnu.
+Preparing to unpack .../09-gcc-14-x86-64-linux-gnu_14.2.0-19_amd64.deb ...
+Unpacking gcc-14-x86-64-linux-gnu (14.2.0-19) ...
+Selecting previously unselected package libstdc++-14-dev:amd64.
+Preparing to unpack .../10-libstdc++-14-dev_14.2.0-19_amd64.deb ...
+Unpacking libstdc++-14-dev:amd64 (14.2.0-19) ...
+Selecting previously unselected package g++-14-x86-64-linux-gnu.
+Preparing to unpack .../11-g++-14-x86-64-linux-gnu_14.2.0-19_amd64.deb ...
+Unpacking g++-14-x86-64-linux-gnu (14.2.0-19) ...
+Selecting previously unselected package gcc-14.
+Preparing to unpack .../12-gcc-14_14.2.0-19_amd64.deb ...
+Unpacking gcc-14 (14.2.0-19) ...
+Selecting previously unselected package g++-14.
+Preparing to unpack .../13-g++-14_14.2.0-19_amd64.deb ...
+Unpacking g++-14 (14.2.0-19) ...
+Preparing to unpack .../14-dpkg-dev_1.22.18+kali1_all.deb ...
+Unpacking dpkg-dev (1.22.18+kali1) over (1.22.4+kali2) ...
+Preparing to unpack .../15-libdpkg-perl_1.22.18+kali1_all.deb ...
+Unpacking libdpkg-perl (1.22.18+kali1) over (1.22.4+kali2) ...
+Preparing to unpack .../16-build-essential_12.12_amd64.deb ...
+Unpacking build-essential (12.12) over (12.10) ...
+Setting up libobjc4:amd64 (14.2.0-19) ...
+Setting up libgomp1:amd64 (14.2.0-19) ...
+Setting up lib32gcc-s1 (14.2.0-19) ...
+Setting up lib32stdc++6 (14.2.0-19) ...
+Setting up libquadmath0:amd64 (14.2.0-19) ...
+Setting up libatomic1:amd64 (14.2.0-19) ...
+Setting up cpp-14-x86-64-linux-gnu (14.2.0-19) ...
+Setting up libdpkg-perl (1.22.18+kali1) ...
+Setting up libgfortran5:amd64 (14.2.0-19) ...
+Setting up cpp-14 (14.2.0-19) ...
+Setting up libubsan1:amd64 (14.2.0-19) ...
+Setting up libhwasan0:amd64 (14.2.0-19) ...
+Setting up libasan8:amd64 (14.2.0-19) ...
+Setting up libtsan2:amd64 (14.2.0-19) ...
+Setting up libcc1-0:amd64 (14.2.0-19) ...
+Setting up liblsan0:amd64 (14.2.0-19) ...
+Setting up libitm1:amd64 (14.2.0-19) ...
+Setting up cpp-x86-64-linux-gnu (4:14.2.0-1) ...
+Setting up dpkg-dev (1.22.18+kali1) ...
+Setting up cpp (4:14.2.0-1) ...
+Setting up libgcc-14-dev:amd64 (14.2.0-19) ...
+Setting up libstdc++-14-dev:amd64 (14.2.0-19) ...
+Setting up gcc-14-x86-64-linux-gnu (14.2.0-19) ...
+Setting up gcc-x86-64-linux-gnu (4:14.2.0-1) ...
+Setting up gcc-14 (14.2.0-19) ...
+Setting up g++-14-x86-64-linux-gnu (14.2.0-19) ...
+Setting up g++-x86-64-linux-gnu (4:14.2.0-1) ...
+Setting up g++-14 (14.2.0-19) ...
+Setting up gcc (4:14.2.0-1) ...
+Setting up g++ (4:14.2.0-1) ...
+Setting up build-essential (12.12) ...
+Processing triggers for libc-bin (2.38-10) ...
+Processing triggers for man-db (2.12.0-3) ...
+Processing triggers for kali-menu (2023.4.7) ...
+                                                                                            
+┌──(mihika㉿mikiha)-[~]
+└─$ cd Documents/HPC\ LAB/Practial\ 1 
+                                                                                            
+┌──(mihika㉿mikiha)-[~/Documents/HPC LAB/Practial 1]
+└─$ gcc -fopenmp omp_hello.c -o omp_hello
+
+                                                                                            
+┌──(mihika㉿mikiha)-[~/Documents/HPC LAB/Practial 1]
+└─$ ./omp_hello
+
+Hello from thread 7
+Hello from thread 10
+Hello from thread 6
+Hello from thread 11
+Hello from thread 0
+Hello from thread 8
+Hello from thread 5
+Hello from thread 1
+Hello from thread 3
+Hello from thread 9
+Hello from thread 4
+Hello from thread 2
+                                                                                            
+┌──(mihika㉿mikiha)-[~/Documents/HPC LAB/Practial 1]
+└─$ gnome-screenshot
+
+
+(gnome-screenshot:19254): Handy-WARNING **: 14:08:26.347: Using GtkSettings:gtk-application-prefer-dark-theme together with HdyStyleManager is unsupported. Please use HdyStyleManager:color-scheme instead.
+** Message: 14:08:26.454: Unable to use GNOME Shell's builtin screenshot interface, resorting to fallback X11.
+                                                                                            
+┌──(mihika㉿mikiha)-[~/Documents/HPC LAB/Practial 1]
+└─$ gnome-screenshot
+
